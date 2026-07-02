@@ -18,3 +18,4 @@ Bireysel satıcılar, ikinci el araç galerileri, ekspertiz firmaları, sigorta 
 Türkiye araç piyasasının dağınık fiyat yapısını tek bir şeffaf platformda topluyoruz. Kullanıcı verileriniz KVKK kapsamında korunur, paylaşım izniniz olmadan üçüncü taraflarla paylaşılmaz. Galeriden; hızlı, ücretsiz ve güvenilir araç değerleme deneyimini herkes için erişilebilir kılar.
 
 5 adımda, birkaç dakikada aracınızın gerçek değerini öğrenin. **Galeriden — Aracınızın gerçek değerini bilmenin en kolay yolu.**
+https://galeriden.com
